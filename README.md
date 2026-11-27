@@ -391,8 +391,6 @@ No data is returned because no matching UPN exists in the Salesperson table.
 
 ## Media
 
----
-
 ## Additional Information
 
 ---
